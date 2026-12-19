@@ -5,7 +5,8 @@ title: AI Security & Verifiable Governance Lab
 
 # AI Security & Verifiable Governance Lab
 **Principal Investigator:** HariHara Prasad Muvvala · Sr. Staff Software Architect  
-**GitHub:** [github.com](https://github.com) · **Connect:** [LinkedIn](https://linkedin.com)
+**GitHub:** [github.com](https://github.com) · **Connect:** [linkedin.com](https://linkedin.com)
+
 
 ---
 
